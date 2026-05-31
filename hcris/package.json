@@ -1,0 +1,46 @@
+{
+  "name": "@healthparse/hcris-parser",
+  "version": "0.1.0",
+  "description": "Dependency-free CLI to parse CMS HCRIS 2552-10 hospital cost report data (CMS/NBER) into tidy CSV.",
+  "type": "module",
+  "bin": {
+    "parse-hcris": "./parse-hcris.mjs"
+  },
+  "exports": {
+    "./field-mappings": "./field-mappings.mjs"
+  },
+  "files": [
+    "parse-hcris.mjs",
+    "field-mappings.mjs",
+    "README.md",
+    "sample/"
+  ],
+  "scripts": {
+    "help": "node parse-hcris.mjs --help",
+    "sample:directory": "node parse-hcris.mjs directory --rpt sample/addr2552_10.sample.csv",
+    "sample:financials": "node parse-hcris.mjs financials --rpt sample/hosp_rpt2552_10.sample.csv --nmrc sample/hosp_nmrc2552_10_long.sample.csv",
+    "sample:worksheets": "node parse-hcris.mjs worksheets --rpt sample/hosp_rpt2552_10.sample.csv --nmrc sample/hosp_nmrc2552_10_long.sample.csv"
+  },
+  "keywords": [
+    "hcris",
+    "cms",
+    "nber",
+    "2552-10",
+    "hospital",
+    "cost-report",
+    "healthcare",
+    "medicare",
+    "csv",
+    "parser"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "Healthparse",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/healthparse/us-health-data-tools"
+  },
+  "homepage": "https://hcris.io"
+}

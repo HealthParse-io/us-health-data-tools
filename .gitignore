@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-error.log*
+
+# Bulk HCRIS / data files — these are large public downloads, never commit.
+# (The small synthetic fixtures under */sample/ are force-kept below.)
+*.csv
+*.zip
+*.gz
+
+# But DO keep the synthetic sample fixtures and their expected outputs.
+!**/sample/
+!**/sample/**
+
+# Local parser output
+out/
+*.out.csv
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
